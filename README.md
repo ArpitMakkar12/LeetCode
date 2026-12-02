@@ -144,6 +144,7 @@
 | [1667-fix-names-in-a-table](https://github.com/ArpitMakkar12/LeetCode/tree/master/1667-fix-names-in-a-table) |
 | [1683-invalid-tweets](https://github.com/ArpitMakkar12/LeetCode/tree/master/1683-invalid-tweets) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/ArpitMakkar12/LeetCode/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
+| [1741-find-total-time-spent-by-each-employee](https://github.com/ArpitMakkar12/LeetCode/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/ArpitMakkar12/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
 | [1789-primary-department-for-each-employee](https://github.com/ArpitMakkar12/LeetCode/tree/master/1789-primary-department-for-each-employee) |
 | [1795-rearrange-products-table](https://github.com/ArpitMakkar12/LeetCode/tree/master/1795-rearrange-products-table) |
